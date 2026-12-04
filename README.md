@@ -1,5 +1,7 @@
 # resolve-edit-skill
 
+> Faz parte da [base de IA do ViktorKav](https://github.com/viktorkav/ia), com prompts, skills e projetos inteiros para usar como ponto de partida.
+
 Skill em português para orientar um agente de IA na edição de vídeos de fala no DaVinci Resolve: organização, seleção de tomadas, corte inicial, áudio, imagens de apoio e revisão.
 
 O arquivo da skill é [resolve-editar/SKILL.md](resolve-editar/SKILL.md). Ele não depende de identidade visual, presets ou plugins de terceiros.
